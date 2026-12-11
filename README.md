@@ -83,7 +83,7 @@ graph LR
 - **G1 Investigación:** fuentes primarias verificadas, informe con control de evidencia.
 - **G2 Guiones:** guion largo + 4 shorts + artículo ES/JA; revisión de kana en dos pasadas.
 - **G3 Producción:** mapas (Natural Earth + pase de precisión BTN100), infografías, capturas documentales con procedencia, máster y shorts; QA de dirección sobre cada entregable.
-- **G4 Publicación:** YouTube con publicación programada (fecha/hora fijadas por API y re-verificadas por relectura), blog a la misma hora, portadas del artículo creadas antes de publicar, verificación automática al día siguiente.
+- **G4 Publicación:** YouTube con publicación programada (fecha/hora fijadas por API y re-verificadas por relectura), blog a la misma hora, portadas del artículo creadas antes de publicar, snapshot del artículo en [`articles/`](articles/) (ver [docs/ARTICLES.md](docs/ARTICLES.md)), verificación automática al día siguiente.
 
 **Regla de locución (intocable):** la velocidad de la voz NO se toca para cuadrar tiempos — ni por tramos ni global. Si falta vídeo, se recorta vídeo o se crean piezas visuales nuevas; el ajuste de timing es problema de imagen y guion, nunca de la voz.
 
@@ -98,13 +98,16 @@ graph LR
 ├── assets/                          # Identidad del canal
 │   ├── SHK_Banner.png
 │   └── SHK_Logo.png
+├── articles/                        # Snapshot de publicación de cada obra
+│   └── AAAA-MM-DD_<slug>/           # Texto JA/ES + manifest con URLs e IDs
 └── docs/
     ├── MANIFESTO.md                 # Manifiesto + ejes temáticos
     ├── STYLE_GUIDE.md               # Gramática visual del canal
     ├── EDITORIAL_DOCTRINE.md        # Reglas editoriales vinculantes
     ├── PRODUCTION.md                # Pipeline de producción
     ├── TRANSPARENCY.md              # Declaración de uso de IA
-    └── LICENSING.md                 # Licencias de assets y créditos
+    ├── LICENSING.md                 # Licencias de assets y créditos
+    └── ARTICLES.md                  # Política de archivo de artículos
 ```
 
 ---

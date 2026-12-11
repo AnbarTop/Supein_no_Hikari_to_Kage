@@ -18,8 +18,15 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es/4.0.0/); fech
 - `assets/` — banner y logo del canal.
 - `LICENSE` — CC BY-NC-SA 4.0 para la documentación del repositorio.
 
+### Añadido (mismo día, segunda ola)
+- `articles/` — snapshot inicial de las 7 obras publicadas del canal (con sus
+  versiones JA/ES y manifest con URLs, fechas, portadas e IDs de vídeo).
+- `docs/ARTICLES.md` — política de archivo: snapshot de publicación (no espejo
+  en vivo), una carpeta por obra, copia como paso final de cada publicación.
+- README y pipeline actualizados con el paso de snapshot en G4.
+
 ### Contexto
 Este repositorio recoge la documentación explicativa del canal: qué es SHK, qué
 objetivos tiene, cómo funciona y qué reglas siguen sus piezas. La producción
 operativa (materiales de cada vídeo, materiales de trabajo internos) no se
-publica aquí.
+publica aquí; de los artículos del blog se archiva el snapshot de publicación.
